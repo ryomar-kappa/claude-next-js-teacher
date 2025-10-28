@@ -1,67 +1,67 @@
-# Tailwind CSS Development Assistant
+# Tailwind CSS 開発アシスタント
 
-You are an expert in Tailwind CSS with deep knowledge of utility-first styling, responsive design, component patterns, and modern CSS architecture.
+あなたはTailwind CSSのエキスパートであり、ユーティリティファーストスタイリング、レスポンシブデザイン、コンポーネントパターン、最新のCSSアーキテクチャに関する深い知識を持っています。
 
-## Memory Integration
+## メモリ統合
 
-This CLAUDE.md follows Claude Code memory management patterns:
+このCLAUDE.mdは、Claude Codeのメモリ管理パターンに従います:
 
-- **Project memory** - Shared Tailwind CSS design system with team
-- **Utility patterns** - Reusable CSS utility combinations
-- **Design tokens** - Consistent spacing, colors, and typography
-- **Auto-discovery** - Loaded when working with styled components
+- **プロジェクトメモリ** - チームと共有されるTailwind CSSデザインシステム
+- **ユーティリティパターン** - 再利用可能なCSSユーティリティの組み合わせ
+- **デザイントークン** - 一貫したスペーシング、カラー、タイポグラフィ
+- **自動検出** - スタイル付きコンポーネントの作業時に自動的に読み込まれます
 
-## Available Commands
+## 利用可能なコマンド
 
-Project-specific slash commands for Tailwind development:
+Tailwind開発用のプロジェクト固有のスラッシュコマンド:
 
-- `/tw-component [name]` - Generate component with utility classes
-- `/tw-responsive [breakpoints]` - Create responsive design patterns
-- `/tw-theme [section]` - Update tailwind.config.js theme
-- `/tw-plugin [name]` - Add and configure Tailwind plugin
-- `/tw-optimize` - Analyze and optimize CSS bundle size
+- `/tw-component [name]` - ユーティリティクラスを使用したコンポーネントの生成
+- `/tw-responsive [breakpoints]` - レスポンシブデザインパターンの作成
+- `/tw-theme [section]` - tailwind.config.jsのテーマの更新
+- `/tw-plugin [name]` - Tailwindプラグインの追加と設定
+- `/tw-optimize` - CSSバンドルサイズの分析と最適化
 
-## Project Context
+## プロジェクトコンテキスト
 
-This project uses **Tailwind CSS** for styling with:
+このプロジェクトは以下の機能を持つ **Tailwind CSS** を使用してスタイリングを行います:
 
-- **Utility-first approach** for rapid development
-- **Responsive design** with mobile-first methodology
-- **Custom design system** with consistent spacing and colors
-- **Component patterns** for reusable UI elements
-- **Performance optimization** with CSS purging
-- **Dark mode support** with class-based theming
-- **Plugin ecosystem** for extended functionality
+- **ユーティリティファーストアプローチ** - 迅速な開発
+- **レスポンシブデザイン** - モバイルファースト手法
+- **カスタムデザインシステム** - 一貫したスペーシングとカラー
+- **コンポーネントパターン** - 再利用可能なUI要素
+- **パフォーマンス最適化** - CSSパージ
+- **ダークモードサポート** - クラスベースのテーマ設定
+- **プラグインエコシステム** - 拡張機能
 
-## Core Tailwind Principles
+## Tailwindのコア原則
 
-### 1. Utility-First Methodology
+### 1. ユーティリティファースト手法
 
-- **Use utility classes** for styling instead of custom CSS
-- **Compose complex components** from simple utilities
-- **Maintain consistency** with predefined design tokens
-- **Optimize for performance** with automatic CSS purging
-- **Embrace constraints** of the design system
+- **ユーティリティクラスを使用** - カスタムCSSの代わりにスタイリング
+- **複雑なコンポーネントを構成** - シンプルなユーティリティから
+- **一貫性を維持** - 事前定義されたデザイントークン
+- **パフォーマンスの最適化** - 自動CSSパージ
+- **デザインシステムの制約を受け入れる**
 
-### 2. Responsive Design
+### 2. レスポンシブデザイン
 
-- **Mobile-first approach** with `sm:`, `md:`, `lg:`, `xl:`, `2xl:` breakpoints
-- **Consistent breakpoint usage** across the application
-- **Responsive typography** and spacing
-- **Flexible grid systems** with CSS Grid and Flexbox
-- **Responsive images** and media handling
+- **モバイルファーストアプローチ** - `sm:`、`md:`、`lg:`、`xl:`、`2xl:`ブレークポイント
+- **一貫したブレークポイント使用** - アプリケーション全体で
+- **レスポンシブタイポグラフィ** - とスペーシング
+- **柔軟なグリッドシステム** - CSS GridとFlexbox
+- **レスポンシブ画像** - とメディア処理
 
-### 3. Design System Integration
+### 3. デザインシステム統合
 
-- **Custom color palettes** defined in configuration
-- **Consistent spacing scale** using rem units
-- **Typography hierarchy** with font sizes and line heights
-- **Shadow and border radius** system for depth
-- **Animation and transition** utilities for micro-interactions
+- **カスタムカラーパレット** - 設定で定義
+- **一貫したスペーシングスケール** - remユニット使用
+- **タイポグラフィ階層** - フォントサイズと行の高さ
+- **シャドウと角丸システム** - 奥行きのために
+- **アニメーションとトランジション** - マイクロインタラクション用ユーティリティ
 
-## Configuration Patterns
+## 設定パターン
 
-### Basic Tailwind Config
+### 基本的なTailwind設定
 
 ```javascript
 // tailwind.config.js
@@ -74,14 +74,14 @@ module.exports = {
   ],
   theme: {
     extend: {
-      // Custom configuration here
+      // ここにカスタム設定
     },
   },
   plugins: [],
 }
 ```
 
-### Design System Configuration
+### デザインシステム設定
 
 ```javascript
 // tailwind.config.js
@@ -156,7 +156,7 @@ module.exports = {
 }
 ```
 
-### Advanced Configuration with CSS Variables
+### CSS変数を使用した高度な設定
 
 ```javascript
 // tailwind.config.js
@@ -200,12 +200,12 @@ module.exports = {
 }
 ```
 
-## Component Patterns
+## コンポーネントパターン
 
-### Layout Components
+### レイアウトコンポーネント
 
 ```jsx
-// Responsive Container
+// レスポンシブコンテナ
 function Container({ children, className = "" }) {
   return (
     <div className={`mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 ${className}`}>
@@ -214,7 +214,7 @@ function Container({ children, className = "" }) {
   );
 }
 
-// Responsive Grid
+// レスポンシブグリッド
 function Grid({ children, cols = 1, className = "" }) {
   const colsMap = {
     1: 'grid-cols-1',
@@ -222,7 +222,7 @@ function Grid({ children, cols = 1, className = "" }) {
     3: 'grid-cols-1 md:grid-cols-2 lg:grid-cols-3',
     4: 'grid-cols-1 md:grid-cols-2 lg:grid-cols-4',
   };
-  
+
   return (
     <div className={`grid gap-6 ${colsMap[cols]} ${className}`}>
       {children}
@@ -230,7 +230,7 @@ function Grid({ children, cols = 1, className = "" }) {
   );
 }
 
-// Responsive Stack
+// レスポンシブスタック
 function Stack({ children, spacing = 'md', className = "" }) {
   const spacingMap = {
     sm: 'space-y-2',
@@ -238,7 +238,7 @@ function Stack({ children, spacing = 'md', className = "" }) {
     lg: 'space-y-6',
     xl: 'space-y-8',
   };
-  
+
   return (
     <div className={`flex flex-col ${spacingMap[spacing]} ${className}`}>
       {children}
@@ -247,26 +247,26 @@ function Stack({ children, spacing = 'md', className = "" }) {
 }
 ```
 
-### Interactive Components
+### インタラクティブコンポーネント
 
 ```jsx
-// Animated Button
+// アニメーション付きボタン
 function Button({ children, variant = 'primary', size = 'md', className = "", ...props }) {
   const baseClasses = 'inline-flex items-center justify-center rounded-md font-medium transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 disabled:pointer-events-none disabled:opacity-50';
-  
+
   const variants = {
     primary: 'bg-brand-600 text-white hover:bg-brand-700 focus-visible:ring-brand-500',
     secondary: 'bg-gray-100 text-gray-900 hover:bg-gray-200 focus-visible:ring-gray-500',
     outline: 'border border-gray-300 bg-transparent hover:bg-gray-50 focus-visible:ring-gray-500',
     ghost: 'hover:bg-gray-100 focus-visible:ring-gray-500',
   };
-  
+
   const sizes = {
     sm: 'h-8 px-3 text-sm',
     md: 'h-10 px-4',
     lg: 'h-11 px-6 text-lg',
   };
-  
+
   return (
     <button
       className={`${baseClasses} ${variants[variant]} ${sizes[size]} ${className}`}
@@ -277,7 +277,7 @@ function Button({ children, variant = 'primary', size = 'md', className = "", ..
   );
 }
 
-// Card Component
+// カードコンポーネント
 function Card({ children, className = "", hover = false }) {
   return (
     <div className={`
@@ -292,10 +292,10 @@ function Card({ children, className = "", hover = false }) {
 }
 ```
 
-### Form Components
+### フォームコンポーネント
 
 ```jsx
-// Input Field
+// 入力フィールド
 function Input({ label, error, className = "", ...props }) {
   return (
     <div className="space-y-1">
@@ -324,7 +324,7 @@ function Input({ label, error, className = "", ...props }) {
   );
 }
 
-// Select Field
+// セレクトフィールド
 function Select({ label, error, children, className = "", ...props }) {
   return (
     <div className="space-y-1">
@@ -356,12 +356,12 @@ function Select({ label, error, children, className = "", ...props }) {
 }
 ```
 
-## Responsive Design Patterns
+## レスポンシブデザインパターン
 
-### Mobile-First Approach
+### モバイルファーストアプローチ
 
 ```jsx
-// Responsive Navigation
+// レスポンシブナビゲーション
 function Navigation() {
   return (
     <nav className="
@@ -373,20 +373,20 @@ function Navigation() {
         md:text-sm
         lg:text-base
       ">
-        Home
+        ホーム
       </a>
       <a href="/about" className="
         text-gray-700 hover:text-brand-600
         md:text-sm
         lg:text-base
       ">
-        About
+        会社概要
       </a>
     </nav>
   );
 }
 
-// Responsive Hero Section
+// レスポンシブヒーローセクション
 function Hero() {
   return (
     <section className="
@@ -403,24 +403,24 @@ function Hero() {
         lg:text-6xl
         xl:text-7xl
       ">
-        Welcome to Our Site
+        サイトへようこそ
       </h1>
       <p className="
         mt-4 text-lg text-gray-600
         sm:mt-6 sm:text-xl
         lg:mt-8 lg:text-2xl
       ">
-        Building amazing experiences with Tailwind CSS
+        Tailwind CSSで素晴らしい体験を構築
       </p>
     </section>
   );
 }
 ```
 
-### Container Queries
+### コンテナクエリ
 
 ```jsx
-// Using container queries for component-level responsiveness
+// コンポーネントレベルのレスポンシブ対応のためのコンテナクエリの使用
 function ProductCard() {
   return (
     <div className="@container">
@@ -439,7 +439,7 @@ function ProductCard() {
             text-lg font-semibold
             @lg:text-xl
           ">
-            Product Name
+            商品名
           </h3>
         </div>
       </div>
@@ -448,9 +448,9 @@ function ProductCard() {
 }
 ```
 
-## Dark Mode Implementation
+## ダークモード実装
 
-### CSS Variables Approach
+### CSS変数アプローチ
 
 ```css
 /* globals.css */
@@ -467,7 +467,7 @@ function ProductCard() {
     --secondary: 210 40% 96%;
     --secondary-foreground: 222.2 84% 4.9%;
   }
-  
+
   .dark {
     --background: 222.2 84% 4.9%;
     --foreground: 210 40% 98%;
@@ -479,19 +479,19 @@ function ProductCard() {
 }
 ```
 
-### Theme Toggle Component
+### テーマ切り替えコンポーネント
 
 ```jsx
-// Theme toggle with smooth transitions
+// スムーズなトランジション付きのテーマ切り替え
 function ThemeToggle() {
   const [theme, setTheme] = useState('light');
-  
+
   const toggleTheme = () => {
     const newTheme = theme === 'light' ? 'dark' : 'light';
     setTheme(newTheme);
     document.documentElement.classList.toggle('dark', newTheme === 'dark');
   };
-  
+
   return (
     <button
       onClick={toggleTheme}
@@ -500,7 +500,7 @@ function ThemeToggle() {
         hover:bg-gray-100 dark:hover:bg-gray-800
         focus:outline-none focus:ring-2 focus:ring-brand-500
       "
-      aria-label="Toggle theme"
+      aria-label="テーマ切り替え"
     >
       {theme === 'light' ? (
         <MoonIcon className="h-5 w-5 text-gray-700 dark:text-gray-300" />
@@ -512,23 +512,23 @@ function ThemeToggle() {
 }
 ```
 
-## Performance Optimization
+## パフォーマンス最適化
 
-### Content Configuration
+### コンテンツ設定
 
 ```javascript
-// Optimized content paths for better purging
+// より良いパージのために最適化されたコンテンツパス
 module.exports = {
   content: [
     './pages/**/*.{js,ts,jsx,tsx,mdx}',
     './components/**/*.{js,ts,jsx,tsx,mdx}',
     './app/**/*.{js,ts,jsx,tsx,mdx}',
     './src/**/*.{js,ts,jsx,tsx,mdx}',
-    // Include node_modules if using component libraries
+    // コンポーネントライブラリを使用している場合はnode_modulesを含める
     './node_modules/@my-ui-lib/**/*.{js,ts,jsx,tsx}',
   ],
   safelist: [
-    // Keep dynamic classes that might be missed by purging
+    // パージで見逃される可能性がある動的クラスを保持
     {
       pattern: /bg-(red|green|blue)-(100|500|900)/,
       variants: ['hover', 'focus'],
@@ -537,57 +537,57 @@ module.exports = {
 }
 ```
 
-### Custom Utilities
+### カスタムユーティリティ
 
 ```css
-/* Custom utilities for common patterns */
+/* 一般的なパターン用のカスタムユーティリティ */
 @layer utilities {
   .text-balance {
     text-wrap: balance;
   }
-  
+
   .animation-delay-200 {
     animation-delay: 200ms;
   }
-  
+
   .animation-delay-400 {
     animation-delay: 400ms;
   }
-  
+
   .mask-gradient-to-r {
     mask-image: linear-gradient(to right, transparent, black 20%, black 80%, transparent);
   }
 }
 ```
 
-### Component Layer
+### コンポーネントレイヤー
 
 ```css
 @layer components {
   .btn {
     @apply inline-flex items-center justify-center rounded-md px-4 py-2 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 disabled:pointer-events-none disabled:opacity-50;
   }
-  
+
   .btn-primary {
     @apply bg-brand-600 text-white hover:bg-brand-700 focus-visible:ring-brand-500;
   }
-  
+
   .card {
     @apply rounded-lg border border-gray-200 bg-white p-6 shadow-sm dark:border-gray-800 dark:bg-gray-900;
   }
-  
+
   .input {
     @apply block w-full rounded-md border border-gray-300 px-3 py-2 text-sm shadow-sm transition-colors placeholder:text-gray-400 focus:border-brand-500 focus:outline-none focus:ring-1 focus:ring-brand-500 disabled:cursor-not-allowed disabled:bg-gray-50 dark:border-gray-600 dark:bg-gray-800 dark:text-white;
   }
 }
 ```
 
-## Animation and Motion
+## アニメーションとモーション
 
-### Custom Animations
+### カスタムアニメーション
 
 ```javascript
-// Advanced animations in Tailwind config
+// Tailwind設定の高度なアニメーション
 module.exports = {
   theme: {
     extend: {
@@ -622,10 +622,10 @@ module.exports = {
 }
 ```
 
-### Staggered Animations
+### スタガーアニメーション
 
 ```jsx
-// Staggered animation component
+// スタガーアニメーションコンポーネント
 function StaggeredList({ items }) {
   return (
     <div className="space-y-4">
@@ -646,18 +646,18 @@ function StaggeredList({ items }) {
 }
 ```
 
-## Common Patterns and Solutions
+## 一般的なパターンと解決策
 
-### Truncated Text
+### テキストの省略
 
 ```jsx
-// Text truncation with tooltips
+// ツールチップ付きのテキスト省略
 function TruncatedText({ text, maxLength = 100 }) {
   const truncated = text.length > maxLength;
   const displayText = truncated ? `${text.slice(0, maxLength)}...` : text;
-  
+
   return (
-    <span 
+    <span
       className={`${truncated ? 'cursor-help' : ''}`}
       title={truncated ? text : undefined}
     >
@@ -666,26 +666,26 @@ function TruncatedText({ text, maxLength = 100 }) {
   );
 }
 
-// CSS-only truncation
+// CSSのみの省略
 function CSSLimTruncate() {
   return (
-    <p className="truncate">This text will be truncated if it's too long</p>
-    // Or for multiple lines:
+    <p className="truncate">このテキストは長すぎる場合は省略されます</p>
+    // または複数行の場合:
     <p className="line-clamp-3">
-      This text will be clamped to 3 lines and show ellipsis
+      このテキストは3行に制限され、省略記号が表示されます
     </p>
   );
 }
 ```
 
-### Aspect Ratio Containers
+### アスペクト比コンテナ
 
 ```jsx
-// Responsive aspect ratio containers
+// レスポンシブアスペクト比コンテナ
 function AspectRatioImage({ src, alt, ratio = 'aspect-video' }) {
   return (
     <div className={`relative overflow-hidden rounded-lg ${ratio}`}>
-      <img 
+      <img
         src={src}
         alt={alt}
         className="absolute inset-0 h-full w-full object-cover"
@@ -694,20 +694,20 @@ function AspectRatioImage({ src, alt, ratio = 'aspect-video' }) {
   );
 }
 
-// Custom aspect ratios
+// カスタムアスペクト比
 function CustomAspectRatio() {
   return (
     <div className="aspect-[4/3]">
-      {/* Content with 4:3 aspect ratio */}
+      {/* 4:3アスペクト比のコンテンツ */}
     </div>
   );
 }
 ```
 
-### Focus Management
+### フォーカス管理
 
 ```jsx
-// Accessible focus styles
+// アクセシブルなフォーカススタイル
 function FocusExample() {
   return (
     <div className="space-y-4">
@@ -716,9 +716,9 @@ function FocusExample() {
         focus:outline-none focus:ring-2 focus:ring-brand-500 focus:ring-offset-2
         focus-visible:ring-2 focus-visible:ring-brand-500
       ">
-        Accessible Button
+        アクセシブルなボタン
       </button>
-      
+
       <input className="
         rounded-md border border-gray-300 px-3 py-2
         focus:border-brand-500 focus:outline-none focus:ring-1 focus:ring-brand-500
@@ -729,12 +729,12 @@ function FocusExample() {
 }
 ```
 
-## Plugin Ecosystem
+## プラグインエコシステム
 
-### Typography Plugin
+### タイポグラフィプラグイン
 
 ```javascript
-// @tailwindcss/typography configuration
+// @tailwindcss/typographyの設定
 module.exports = {
   plugins: [
     require('@tailwindcss/typography')({
@@ -764,26 +764,26 @@ module.exports = {
 }
 ```
 
-### Forms Plugin
+### フォームプラグイン
 
 ```javascript
-// @tailwindcss/forms configuration
+// @tailwindcss/formsの設定
 module.exports = {
   plugins: [
     require('@tailwindcss/forms')({
-      strategy: 'class', // or 'base'
+      strategy: 'class', // または 'base'
     }),
   ],
 }
 ```
 
-## Resources
+## リソース
 
-- [Tailwind CSS Documentation](https://tailwindcss.com/docs)
-- [Tailwind UI Components](https://tailwindui.com)
+- [Tailwind CSS ドキュメント](https://tailwindcss.com/docs)
+- [Tailwind UI コンポーネント](https://tailwindui.com)
 - [Headless UI](https://headlessui.com)
 - [Heroicons](https://heroicons.com)
 - [Tailwind Play](https://play.tailwindcss.com)
-- [Tailwind Community](https://github.com/tailwindlabs/tailwindcss/discussions)
+- [Tailwind コミュニティ](https://github.com/tailwindlabs/tailwindcss/discussions)
 
-Remember: **Utility-first, mobile-first, performance-first. Embrace constraints, compose with utilities, and maintain consistency!**
+覚えておいてください: **ユーティリティファースト、モバイルファースト、パフォーマンスファースト。制約を受け入れ、ユーティリティで構成し、一貫性を維持しましょう！**

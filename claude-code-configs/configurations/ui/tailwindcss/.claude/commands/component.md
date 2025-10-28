@@ -1,18 +1,18 @@
 ---
-description: Generate component with Tailwind utility classes
+description: Tailwindユーティリティクラスでコンポーネントを生成
 argument-hint: "[component-name] [type]"
 allowed-tools: Write, Read, Edit
 ---
 
-Generate Tailwind component: $ARGUMENTS
+Tailwindコンポーネントを生成: $ARGUMENTS
 
-Follow utility-first principles:
-1. Create component with proper utility classes
-2. Include responsive design patterns
-3. Add dark mode support if applicable
-4. Use semantic class combinations
-5. Include accessibility utilities
+ユーティリティファーストの原則に従ってください:
+1. 適切なユーティリティクラスでコンポーネントを作成
+2. レスポンシブデザインパターンを含める
+3. 該当する場合はダークモードサポートを追加
+4. セマンティックなクラスの組み合わせを使用
+5. アクセシビリティユーティリティを含める
 
-Types: button, card, form, layout, navigation
+タイプ: button, card, form, layout, navigation
 
-Example: `/component Button primary` or `/component Card hover`
+例: `/component Button primary` または `/component Card hover`

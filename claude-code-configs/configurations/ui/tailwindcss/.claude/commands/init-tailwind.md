@@ -1,72 +1,72 @@
 ---
 name: init-tailwind
-description: Initialize TailwindCSS in a new project with optimal configuration
+description: 最適な設定で新しいプロジェクトにTailwindCSSを初期化
 tools: Write, Edit, Bash
 ---
 
-# Initialize TailwindCSS Project
+# TailwindCSSプロジェクトの初期化
 
-This command sets up a new TailwindCSS project with best practices and optimal configuration.
+このコマンドは、ベストプラクティスと最適な設定を使用して新しいTailwindCSSプロジェクトをセットアップします。
 
-## What This Command Does
+## このコマンドの機能
 
-1. **Install TailwindCSS and Dependencies**
-   - Installs TailwindCSS, PostCSS, and Autoprefixer
-   - Adds common TailwindCSS plugins
-   - Sets up development dependencies
+1. **TailwindCSSと依存関係のインストール**
+   - TailwindCSS、PostCSS、Autoprefixerをインストール
+   - 一般的なTailwindCSSプラグインを追加
+   - 開発依存関係をセットアップ
 
-2. **Create Configuration Files**
-   - Generates optimized `tailwind.config.js`
-   - Creates `postcss.config.js`
-   - Sets up CSS entry point with Tailwind directives
+2. **設定ファイルの作成**
+   - 最適化された`tailwind.config.js`を生成
+   - `postcss.config.js`を作成
+   - Tailwindディレクティブを含むCSSエントリーポイントをセットアップ
 
-3. **Configure Content Paths**
-   - Sets up content scanning for your framework
-   - Optimizes purging configuration
-   - Adds safelist for dynamic classes
+3. **コンテンツパスの設定**
+   - フレームワークのコンテンツスキャンをセットアップ
+   - パージ設定を最適化
+   - 動的クラスのセーフリストを追加
 
-## Usage Examples
+## 使用例
 
-### Next.js Project
+### Next.jsプロジェクト
 
 ```bash
-# Install TailwindCSS for Next.js
+# Next.js用のTailwindCSSをインストール
 npm install -D tailwindcss postcss autoprefixer @tailwindcss/typography @tailwindcss/forms @tailwindcss/aspect-ratio
 
-# Generate config files
+# 設定ファイルを生成
 npx tailwindcss init -p
 
-# Configure for Next.js paths
+# Next.jsのパス用に設定
 ```
 
-### React/Vite Project  
+### React/Viteプロジェクト
 
 ```bash
-# Install TailwindCSS for Vite
+# Vite用のTailwindCSSをインストール
 npm install -D tailwindcss postcss autoprefixer @tailwindcss/typography @tailwindcss/forms
 
-# Generate config
+# 設定を生成
 npx tailwindcss init -p
 
-# Configure for React/Vite paths
+# React/Viteのパス用に設定
 ```
 
-### Vanilla HTML Project
+### バニラHTMLプロジェクト
 
 ```bash
-# Install TailwindCSS CLI
+# TailwindCSS CLIをインストール
 npm install -D tailwindcss
 
-# Generate config
+# 設定を生成
 npx tailwindcss init
 
-# Build CSS file
+# CSSファイルをビルド
 npx tailwindcss -i ./src/input.css -o ./dist/output.css --watch
 ```
 
-## Configuration Templates
+## 設定テンプレート
 
-### Optimized Tailwind Config
+### 最適化されたTailwind設定
 
 ```javascript
 /** @type {import('tailwindcss').Config} */
@@ -83,7 +83,7 @@ module.exports = {
       colors: {
         primary: {
           50: '#eff6ff',
-          100: '#dbeafe', 
+          100: '#dbeafe',
           200: '#bfdbfe',
           300: '#93c5fd',
           400: '#60a5fa',
@@ -122,7 +122,7 @@ module.exports = {
 }
 ```
 
-### PostCSS Configuration
+### PostCSS設定
 
 ```javascript
 module.exports = {
@@ -133,7 +133,7 @@ module.exports = {
 }
 ```
 
-### CSS Entry Point
+### CSSエントリーポイント
 
 ```css
 @tailwind base;
@@ -144,7 +144,7 @@ module.exports = {
   html {
     font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
   }
-  
+
   body {
     @apply bg-white text-gray-900 dark:bg-gray-900 dark:text-gray-100;
   }
@@ -154,16 +154,16 @@ module.exports = {
   .btn {
     @apply inline-flex items-center justify-center rounded-md px-4 py-2 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 disabled:pointer-events-none disabled:opacity-50;
   }
-  
+
   .btn-primary {
     @apply bg-primary-600 text-white hover:bg-primary-700 focus-visible:ring-primary-500;
   }
 }
 ```
 
-## Project-Specific Optimizations
+## プロジェクト固有の最適化
 
-### Next.js Optimization
+### Next.js最適化
 
 ```javascript
 // next.config.js
@@ -176,7 +176,7 @@ const nextConfig = {
 module.exports = nextConfig
 ```
 
-### Vite Optimization
+### Vite最適化
 
 ```javascript
 // vite.config.js
@@ -192,7 +192,7 @@ export default defineConfig({
 })
 ```
 
-## Package.json Scripts
+## package.jsonスクリプト
 
 ```json
 {
@@ -204,26 +204,26 @@ export default defineConfig({
 }
 ```
 
-## Best Practices Setup
+## ベストプラクティスのセットアップ
 
-1. **Content Configuration**
-   - Include all template file paths
-   - Use specific extensions for better performance
-   - Exclude build directories and node_modules
+1. **コンテンツ設定**
+   - すべてのテンプレートファイルパスを含める
+   - パフォーマンス向上のために特定の拡張子を使用
+   - ビルドディレクトリとnode_modulesを除外
 
-2. **Plugin Selection**
-   - Start with essential plugins (typography, forms)
-   - Add aspect-ratio for responsive images
-   - Consider container-queries for advanced layouts
+2. **プラグイン選択**
+   - 必須プラグイン（typography、forms）から開始
+   - レスポンシブ画像用にaspect-ratioを追加
+   - 高度なレイアウトにはcontainer-queriesを検討
 
-3. **Theme Configuration**
-   - Extend default theme rather than replacing
-   - Use semantic color names
-   - Define consistent spacing and typography scales
+3. **テーマ設定**
+   - デフォルトテーマを置き換えるのではなく拡張
+   - セマンティックなカラー名を使用
+   - 一貫したスペーシングとタイポグラフィスケールを定義
 
-4. **Performance**
-   - Enable CSS purging for production
-   - Use specific content paths
-   - Consider CSS-in-JS integration if needed
+4. **パフォーマンス**
+   - 本番環境ではCSSパージを有効化
+   - 特定のコンテンツパスを使用
+   - 必要に応じてCSS-in-JS統合を検討
 
-Remember: **Start simple, extend gradually, and optimize for your specific use case!**
+覚えておいてください: **シンプルに始め、徐々に拡張し、特定のユースケースに最適化しましょう！**

@@ -1,68 +1,68 @@
-# Tailwind CSS Claude Code Configuration 🎨
+# Tailwind CSS Claude Code 設定
 
-A comprehensive Claude Code configuration for building beautiful, responsive, and performant user interfaces with Tailwind CSS, utility-first styling, and modern design systems.
+Tailwind CSSを使用した美しく、レスポンシブでパフォーマンスの高いユーザーインターフェースを構築するための、包括的なClaude Code設定です。ユーティリティファースト スタイリングと最新のデザインシステムに対応しています。
 
-## ✨ Features
+## 特徴
 
-This configuration provides:
+この設定は以下を提供します:
 
-- **Utility-first CSS mastery** with Tailwind's complete toolkit
-- **Responsive design patterns** with mobile-first methodology
-- **Design system architecture** with custom colors, spacing, and typography
-- **Component composition patterns** using utility classes
-- **Dark mode implementation** with seamless theming
-- **Performance optimization** with CSS purging and minimal bundles
-- **Animation and motion** utilities for engaging interfaces
-- **Accessibility best practices** with focus management and semantic HTML
+- **ユーティリティファースト CSS の習得** - Tailwindの完全なツールキット
+- **レスポンシブデザインパターン** - モバイルファースト手法
+- **デザインシステムアーキテクチャ** - カスタムカラー、スペーシング、タイポグラフィ
+- **コンポーネント構成パターン** - ユーティリティクラスを使用した構成
+- **ダークモード実装** - シームレスなテーマ切り替え
+- **パフォーマンス最適化** - CSSパージと最小限のバンドル
+- **アニメーションとモーション** - 魅力的なインターフェースのためのユーティリティ
+- **アクセシビリティのベストプラクティス** - フォーカス管理とセマンティックHTML
 
-## 📦 Installation
+## インストール
 
-1. Copy the `.claude` directory to your project root:
+1. `.claude`ディレクトリをプロジェクトのルートにコピーします:
 
 ```bash
 cp -r tailwindcss/.claude your-project/
 cp tailwindcss/CLAUDE.md your-project/
 ```
 
-2. Install Tailwind CSS in your project:
+2. プロジェクトにTailwind CSSをインストールします:
 
 ```bash
 npm install -D tailwindcss postcss autoprefixer
 npx tailwindcss init -p
 
-# Optional: Install additional plugins
+# オプション: 追加のプラグインをインストール
 npm install -D @tailwindcss/typography @tailwindcss/forms @tailwindcss/aspect-ratio @tailwindcss/container-queries
 ```
 
-3. The configuration will be automatically loaded when you start Claude Code in your project.
+3. プロジェクトでClaude Codeを起動すると、設定が自動的に読み込まれます。
 
-## 🎯 What You Get
+## 提供内容
 
-### Tailwind CSS Expertise
+### Tailwind CSS の専門知識
 
-- **Utility-first methodology** - Building complex components with simple utilities
-- **Responsive design mastery** - Mobile-first approach with consistent breakpoints
-- **Design system creation** - Custom colors, spacing, typography, and component tokens
-- **Performance optimization** - CSS purging, minimal bundles, and efficient styling
-- **Dark mode implementation** - Seamless theming with class-based or CSS variable approaches
-- **Component patterns** - Reusable utility compositions for common UI elements
+- **ユーティリティファースト手法** - シンプルなユーティリティで複雑なコンポーネントを構築
+- **レスポンシブデザインの習得** - 一貫したブレークポイントを持つモバイルファーストアプローチ
+- **デザインシステムの作成** - カスタムカラー、スペーシング、タイポグラフィ、コンポーネントトークン
+- **パフォーマンス最適化** - CSSパージ、最小限のバンドル、効率的なスタイリング
+- **ダークモード実装** - クラスベースまたはCSS変数アプローチによるシームレスなテーマ設定
+- **コンポーネントパターン** - 一般的なUI要素のための再利用可能なユーティリティ構成
 
-### Key Development Areas
+### 主な開発領域
 
-| Area | Coverage |
+| 領域 | カバー範囲 |
 |------|----------|
-| **Layout** | Flexbox, Grid, Container queries, Responsive design |
-| **Typography** | Font families, sizes, weights, line heights, text styles |
-| **Colors** | Custom palettes, semantic tokens, dark mode, opacity |
-| **Spacing** | Margin, padding, gap, custom scale, responsive spacing |
-| **Borders** | Radius, width, colors, shadows, outlines |
-| **Animations** | Transitions, transforms, keyframes, micro-interactions |
-| **Components** | Buttons, forms, cards, navigation, complex UI patterns |
-| **Performance** | Purging, optimization, bundle size, loading strategies |
+| **レイアウト** | Flexbox、Grid、コンテナクエリ、レスポンシブデザイン |
+| **タイポグラフィ** | フォントファミリー、サイズ、ウェイト、行の高さ、テキストスタイル |
+| **カラー** | カスタムパレット、セマンティックトークン、ダークモード、透明度 |
+| **スペーシング** | マージン、パディング、ギャップ、カスタムスケール、レスポンシブスペーシング |
+| **ボーダー** | 角丸、幅、色、シャドウ、アウトライン |
+| **アニメーション** | トランジション、トランスフォーム、キーフレーム、マイクロインタラクション |
+| **コンポーネント** | ボタン、フォーム、カード、ナビゲーション、複雑なUIパターン |
+| **パフォーマンス** | パージ、最適化、バンドルサイズ、ロード戦略 |
 
-## 🚀 Quick Start Examples
+## クイックスタート例
 
-### Basic Configuration
+### 基本設定
 
 ```javascript
 // tailwind.config.js
@@ -88,25 +88,25 @@ module.exports = {
 }
 ```
 
-### Component Examples
+### コンポーネント例
 
 ```jsx
-// Button Component with Variants
+// バリアント付きボタンコンポーネント
 function Button({ children, variant = 'primary', size = 'md' }) {
   const baseClasses = 'inline-flex items-center justify-center rounded-md font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 disabled:pointer-events-none disabled:opacity-50';
-  
+
   const variants = {
     primary: 'bg-brand-600 text-white hover:bg-brand-700',
     secondary: 'bg-gray-100 text-gray-900 hover:bg-gray-200',
     outline: 'border border-gray-300 bg-transparent hover:bg-gray-50',
   };
-  
+
   const sizes = {
     sm: 'h-8 px-3 text-sm',
     md: 'h-10 px-4',
     lg: 'h-11 px-6 text-lg',
   };
-  
+
   return (
     <button className={`${baseClasses} ${variants[variant]} ${sizes[size]}`}>
       {children}
@@ -114,7 +114,7 @@ function Button({ children, variant = 'primary', size = 'md' }) {
   );
 }
 
-// Responsive Card Component
+// レスポンシブカードコンポーネント
 function Card({ children, hover = false }) {
   return (
     <div className={`
@@ -128,10 +128,10 @@ function Card({ children, hover = false }) {
 }
 ```
 
-### Responsive Design
+### レスポンシブデザイン
 
 ```jsx
-// Mobile-First Responsive Layout
+// モバイルファースト レスポンシブレイアウト
 function ResponsiveLayout() {
   return (
     <div className="
@@ -155,7 +155,7 @@ function ResponsiveLayout() {
           lg:text-5xl
           xl:text-6xl
         ">
-          Responsive Typography
+          レスポンシブタイポグラフィ
         </h1>
       </div>
     </div>
@@ -163,18 +163,18 @@ function ResponsiveLayout() {
 }
 ```
 
-## 🔧 Configuration Patterns
+## 設定パターン
 
-### Design System Setup
+### デザインシステムのセットアップ
 
 ```javascript
-// Advanced Tailwind configuration
+// 高度なTailwind設定
 module.exports = {
   darkMode: 'class',
   theme: {
     extend: {
       colors: {
-        // Custom brand colors
+        // カスタムブランドカラー
         brand: {
           50: '#f0f9ff',
           100: '#e0f2fe',
@@ -183,7 +183,7 @@ module.exports = {
           600: '#0284c7',
           900: '#0c4a6e',
         },
-        // Semantic colors using CSS variables
+        // CSS変数を使用したセマンティックカラー
         background: 'hsl(var(--background))',
         foreground: 'hsl(var(--foreground))',
         primary: {
@@ -220,7 +220,7 @@ module.exports = {
 }
 ```
 
-### CSS Variables for Theming
+### テーマ設定のためのCSS変数
 
 ```css
 /* globals.css */
@@ -235,7 +235,7 @@ module.exports = {
     --primary: 221.2 83.2% 53.3%;
     --primary-foreground: 210 40% 98%;
   }
-  
+
   .dark {
     --background: 222.2 84% 4.9%;
     --foreground: 210 40% 98%;
@@ -248,28 +248,28 @@ module.exports = {
   .btn {
     @apply inline-flex items-center justify-center rounded-md px-4 py-2 text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 disabled:pointer-events-none disabled:opacity-50;
   }
-  
+
   .card {
     @apply rounded-lg border border-gray-200 bg-white p-6 shadow-sm dark:border-gray-800 dark:bg-gray-900;
   }
 }
 ```
 
-## 🌓 Dark Mode Implementation
+## ダークモード実装
 
-### Class-Based Dark Mode
+### クラスベースのダークモード
 
 ```jsx
-// Theme toggle component
+// テーマ切り替えコンポーネント
 function ThemeToggle() {
   const [theme, setTheme] = useState('light');
-  
+
   const toggleTheme = () => {
     const newTheme = theme === 'light' ? 'dark' : 'light';
     setTheme(newTheme);
     document.documentElement.classList.toggle('dark');
   };
-  
+
   return (
     <button
       onClick={toggleTheme}
@@ -284,7 +284,7 @@ function ThemeToggle() {
   );
 }
 
-// Dark mode aware components
+// ダークモード対応コンポーネント
 function DarkModeCard({ children }) {
   return (
     <div className="
@@ -298,12 +298,12 @@ function DarkModeCard({ children }) {
 }
 ```
 
-## 📱 Responsive Patterns
+## レスポンシブパターン
 
-### Responsive Grid Systems
+### レスポンシブグリッドシステム
 
 ```jsx
-// Auto-responsive grid
+// 自動レスポンシブグリッド
 function ResponsiveGrid({ children }) {
   return (
     <div className="
@@ -318,7 +318,7 @@ function ResponsiveGrid({ children }) {
   );
 }
 
-// Container queries for component-level responsiveness
+// コンポーネントレベルのレスポンシブ対応のためのコンテナクエリ
 function ContainerAwareCard() {
   return (
     <div className="@container">
@@ -332,7 +332,7 @@ function ContainerAwareCard() {
           @md:text-xl
           @lg:text-2xl
         ">
-          Container Query Title
+          コンテナクエリタイトル
         </h3>
       </div>
     </div>
@@ -340,30 +340,30 @@ function ContainerAwareCard() {
 }
 ```
 
-### Responsive Navigation
+### レスポンシブナビゲーション
 
 ```jsx
-// Mobile-first navigation
+// モバイルファースト ナビゲーション
 function Navigation() {
   const [isOpen, setIsOpen] = useState(false);
-  
+
   return (
     <nav className="bg-white shadow-sm">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex h-16 justify-between">
-          {/* Logo */}
+          {/* ロゴ */}
           <div className="flex items-center">
             <img className="h-8 w-8" src="/logo.svg" alt="Logo" />
           </div>
-          
-          {/* Desktop Navigation */}
+
+          {/* デスクトップナビゲーション */}
           <div className="hidden md:flex md:items-center md:space-x-8">
-            <a href="/" className="text-gray-700 hover:text-brand-600">Home</a>
-            <a href="/about" className="text-gray-700 hover:text-brand-600">About</a>
-            <a href="/contact" className="text-gray-700 hover:text-brand-600">Contact</a>
+            <a href="/" className="text-gray-700 hover:text-brand-600">ホーム</a>
+            <a href="/about" className="text-gray-700 hover:text-brand-600">会社概要</a>
+            <a href="/contact" className="text-gray-700 hover:text-brand-600">お問い合わせ</a>
           </div>
-          
-          {/* Mobile menu button */}
+
+          {/* モバイルメニューボタン */}
           <div className="md:hidden">
             <button
               onClick={() => setIsOpen(!isOpen)}
@@ -373,14 +373,14 @@ function Navigation() {
             </button>
           </div>
         </div>
-        
-        {/* Mobile Navigation */}
+
+        {/* モバイルナビゲーション */}
         {isOpen && (
           <div className="md:hidden">
             <div className="space-y-1 px-2 pb-3 pt-2">
-              <a href="/" className="block px-3 py-2 text-gray-700">Home</a>
-              <a href="/about" className="block px-3 py-2 text-gray-700">About</a>
-              <a href="/contact" className="block px-3 py-2 text-gray-700">Contact</a>
+              <a href="/" className="block px-3 py-2 text-gray-700">ホーム</a>
+              <a href="/about" className="block px-3 py-2 text-gray-700">会社概要</a>
+              <a href="/contact" className="block px-3 py-2 text-gray-700">お問い合わせ</a>
             </div>
           </div>
         )}
@@ -390,12 +390,12 @@ function Navigation() {
 }
 ```
 
-## 🎬 Animation and Motion
+## アニメーションとモーション
 
-### Custom Animations
+### カスタムアニメーション
 
 ```jsx
-// Staggered animation list
+// スタガーアニメーションリスト
 function StaggeredList({ items }) {
   return (
     <div className="space-y-4">
@@ -415,7 +415,7 @@ function StaggeredList({ items }) {
   );
 }
 
-// Interactive hover effects
+// インタラクティブなホバー効果
 function InteractiveCard({ children }) {
   return (
     <div className="
@@ -434,10 +434,10 @@ function InteractiveCard({ children }) {
 }
 ```
 
-### Loading States
+### ローディング状態
 
 ```jsx
-// Skeleton loading components
+// スケルトンローディングコンポーネント
 function SkeletonCard() {
   return (
     <div className="animate-pulse rounded-lg border border-gray-200 p-6">
@@ -448,26 +448,26 @@ function SkeletonCard() {
   );
 }
 
-// Spinner component
+// スピナーコンポーネント
 function Spinner({ size = 'md' }) {
   const sizes = {
     sm: 'h-4 w-4',
     md: 'h-8 w-8',
     lg: 'h-12 w-12',
   };
-  
+
   return (
     <div className={`${sizes[size]} animate-spin rounded-full border-2 border-gray-300 border-t-brand-600`} />
   );
 }
 ```
 
-## 📊 Performance Optimization
+## パフォーマンス最適化
 
-### Content Optimization
+### コンテンツの最適化
 
 ```javascript
-// Optimized content configuration
+// 最適化されたコンテンツ設定
 module.exports = {
   content: [
     './pages/**/*.{js,ts,jsx,tsx,mdx}',
@@ -475,71 +475,71 @@ module.exports = {
     './app/**/*.{js,ts,jsx,tsx,mdx}',
   ],
   safelist: [
-    // Dynamic classes that might be purged incorrectly
+    // 誤ってパージされる可能性がある動的クラス
     {
       pattern: /bg-(red|green|blue)-(100|500|900)/,
       variants: ['hover', 'focus'],
     },
   ],
   blocklist: [
-    // Classes to never include
+    // 決して含めないクラス
     'container',
     'collapsible',
   ],
 }
 ```
 
-### Bundle Size Optimization
+### バンドルサイズの最適化
 
 ```javascript
-// Plugin configuration for smaller bundles
+// より小さなバンドルのためのプラグイン設定
 module.exports = {
   plugins: [
     require('@tailwindcss/typography')({
       className: 'prose',
-      target: 'modern', // Smaller bundle size
+      target: 'modern', // より小さなバンドルサイズ
     }),
     require('@tailwindcss/forms')({
-      strategy: 'class', // Only include when using form-* classes
+      strategy: 'class', // form-*クラスを使用する場合のみ含める
     }),
   ],
   corePlugins: {
-    // Disable unused core plugins
+    // 未使用のコアプラグインを無効化
     container: false,
     accessibility: false,
   },
 }
 ```
 
-## 🧪 Testing Integration
+## テスト統合
 
-### Component Testing with Tailwind Classes
+### Tailwindクラスを使用したコンポーネントテスト
 
 ```jsx
-// Testing utility classes
+// ユーティリティクラスのテスト
 import { render, screen } from '@testing-library/react';
 
 describe('Button Component', () => {
-  it('applies correct styling classes', () => {
-    render(<Button variant="primary">Click me</Button>);
+  it('正しいスタイリングクラスを適用', () => {
+    render(<Button variant="primary">クリック</Button>);
     const button = screen.getByRole('button');
-    
+
     expect(button).toHaveClass('bg-brand-600', 'text-white', 'hover:bg-brand-700');
   });
-  
-  it('responds to different screen sizes', () => {
+
+  it('異なる画面サイズに対応', () => {
     render(<ResponsiveCard />);
     const card = screen.getByTestId('card');
-    
+
     expect(card).toHaveClass('p-4', 'md:p-6', 'lg:p-8');
   });
 });
 ```
 
-### Visual Regression Testing
+### ビジュアルリグレッションテスト
 
 ```javascript
-// Storybook configuration for visual testing
+// ビジュアルテスト用のStorybook設定
 export default {
   title: 'Components/Button',
   component: Button,
@@ -556,44 +556,42 @@ export default {
 
 export const AllVariants = () => (
   <div className="space-y-4">
-    <Button variant="primary">Primary Button</Button>
-    <Button variant="secondary">Secondary Button</Button>
-    <Button variant="outline">Outline Button</Button>
+    <Button variant="primary">プライマリボタン</Button>
+    <Button variant="secondary">セカンダリボタン</Button>
+    <Button variant="outline">アウトラインボタン</Button>
   </div>
 );
 ```
 
-## 🔗 Integration
+## 統合
 
-This configuration works seamlessly with:
+この設定は以下とシームレスに動作します:
 
-- **Next.js 15** - App Router and Server Components styling
-- **React/Vue/Svelte** - Component-based architectures
-- **shadcn/ui** - Pre-built accessible components
-- **Headless UI** - Unstyled, accessible UI primitives
-- **Framer Motion** - Animation library integration
-- **Storybook** - Component documentation and testing
+- **Next.js 15** - App RouterとServer Componentsのスタイリング
+- **React/Vue/Svelte** - コンポーネントベースアーキテクチャ
+- **shadcn/ui** - 事前構築されたアクセシブルなコンポーネント
+- **Headless UI** - スタイルなしのアクセシブルなUIプリミティブ
+- **Framer Motion** - アニメーションライブラリ統合
+- **Storybook** - コンポーネントドキュメントとテスト
 
-## 📚 Resources
+## リソース
 
-- [Tailwind CSS Documentation](https://tailwindcss.com/docs)
-- [Tailwind UI Components](https://tailwindui.com)
+- [Tailwind CSS ドキュメント](https://tailwindcss.com/docs)
+- [Tailwind UI コンポーネント](https://tailwindui.com)
 - [Headless UI](https://headlessui.com)
 - [Heroicons](https://heroicons.com)
-- [Tailwind Play](https://play.tailwindcss.com) - Online playground
-- [Tailwind Community](https://github.com/tailwindlabs/tailwindcss/discussions)
+- [Tailwind Play](https://play.tailwindcss.com) - オンラインプレイグラウンド
+- [Tailwind コミュニティ](https://github.com/tailwindlabs/tailwindcss/discussions)
 - [Awesome Tailwind CSS](https://github.com/aniftyco/awesome-tailwindcss)
 
-## 🎨 Design Resources
+## デザインリソース
 
-- [Color palette generators](https://tailwindcss.com/docs/customizing-colors)
-- [Typography scale calculator](https://type-scale.com)
-- [Spacing scale reference](https://tailwindcss.com/docs/customizing-spacing)
-- [Component examples](https://tailwindcomponents.com)
-- [Templates and themes](https://tailwindtemplates.co)
+- [カラーパレットジェネレーター](https://tailwindcss.com/docs/customizing-colors)
+- [タイポグラフィスケール計算機](https://type-scale.com)
+- [スペーシングスケールリファレンス](https://tailwindcss.com/docs/customizing-spacing)
+- [コンポーネント例](https://tailwindcomponents.com)
+- [テンプレートとテーマ](https://tailwindtemplates.co)
 
 ---
 
-**Ready to build stunning, responsive interfaces with Claude Code and Tailwind CSS!**
-
-🌟 **Star this configuration** if it accelerates your UI development workflow!
+**Claude CodeとTailwind CSSで素晴らしいレスポンシブインターフェースを構築する準備が整いました！**
